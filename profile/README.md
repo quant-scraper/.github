@@ -10,7 +10,7 @@ Every open role at quantitative trading firms and AI companies, plus big tech's 
 | [Big Tech](https://quant-scraper.com/big-tech) (students) | 59 | 2,026 |
 | [AI Companies](https://quant-scraper.com/ai) | 31 | 2,855 |
 
-<sub>Updated 2026-12-20 16:10 UTC, after the latest ingest.</sub>
+<sub>Updated 2026-12-20 20:35 UTC, after the latest ingest.</sub>
 
 ## Student role lists
 
